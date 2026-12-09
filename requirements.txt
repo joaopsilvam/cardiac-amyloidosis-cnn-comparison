@@ -1,0 +1,10 @@
+tensorflow[and-cuda]==2.22.*   # use "tensorflow==2.22.*" on machines without an NVIDIA GPU
+keras==3.12.*
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+pillow
+opencv-python
+jupyterlab
